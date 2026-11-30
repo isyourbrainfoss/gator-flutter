@@ -7,3 +7,4 @@ Terminal=false
 Type=Application
 Categories=Network;FileTransfer;Utility;
 StartupWMClass=org.gator.gator
+X-Purism-FormFactor=Workstation;Mobile;

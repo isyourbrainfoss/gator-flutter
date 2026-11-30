@@ -6,13 +6,13 @@ import 'package:gator/models/gator_settings.dart';
 import 'package:gator/services/croc_parser.dart';
 
 void main() {
-  test('pins bundled croc 11.6.6', () {
-    expect(crocVersion, '11.6.6');
-    expect(crocAboutLabel(), 'croc v11.6.6');
-    expect(crocAboutLabel(''), 'croc v11.6.6');
-    expect(crocAboutLabel('croc version 11.6.6'), 'croc v11.6.6');
-    expect(crocAboutLabel('croc version v11.6.6\n'), 'croc v11.6.6');
-    expect(crocAboutLabel('dev'), 'croc v11.6.6');
+  test('pins bundled croc 11.6.7', () {
+    expect(crocVersion, '11.6.7');
+    expect(crocAboutLabel(), 'croc v11.6.7');
+    expect(crocAboutLabel(''), 'croc v11.6.7');
+    expect(crocAboutLabel('croc version 11.6.7'), 'croc v11.6.7');
+    expect(crocAboutLabel('croc version v11.6.7\n'), 'croc v11.6.7');
+    expect(crocAboutLabel('dev'), 'croc v11.6.7');
     expect(crocAboutLabel('croc version 9.0.0'), 'croc v9.0.0');
   });
 
@@ -153,7 +153,7 @@ void main() {
       expect(extractCrocCodeFromLine('On the other computer, run:'), isNull);
     });
 
-    test('strips POSIX single quotes from croc 11.6.6 instruction tokens', () {
+    test('strips POSIX single quotes from croc 11.6.6+ instruction tokens', () {
       expect(extractCrocCodeFromLine("  croc 'foo&bar'"), 'foo&bar');
       expect(
         extractCrocCodeFromLine(

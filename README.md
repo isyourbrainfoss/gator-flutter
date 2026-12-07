@@ -101,7 +101,7 @@ flutter run   # Android device/emulator, or -d linux for desktop dev
 ### Build assets
 
 ```bash
-./tool/build_croc_android.sh   # croc 11.6.7 (requires Go 1.27.4+)
+./tool/build_croc_android.sh   # croc 11.6.9 (requires Go 1.27.4+)
 ./tool/generate_icons.sh       # launcher icons from GTK SVG
 ```
 

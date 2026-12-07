@@ -36,8 +36,8 @@ jobs:
 
       - name: Start local croc relay (for test/croc_e2e_test.dart)
         env:
-          CROC_VERSION: 11.6.7
-          CROC_SHA256: 575a7b4fe53e7b8f2143e30c0f4971b7eb4573af0f921bb5e2db1e703a3bc180
+          CROC_VERSION: 11.6.9
+          CROC_SHA256: a494d3efacb33cf4f80144f6cba8d60a6e97301a333206195ced2eeccf8bb3a4
         run: |
           set -euo pipefail
           TARBALL="croc_v${CROC_VERSION}_Linux-64bit.tar.gz"

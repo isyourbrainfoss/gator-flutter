@@ -152,7 +152,7 @@ void main() {
             settingsRepositoryProvider.overrideWithValue(repo),
             appVersionProvider.overrideWith((ref) async => '1.5.17+18'),
             crocBinaryLocatorProvider.overrideWithValue(
-              _FixedCrocVersion('croc version 11.6.7'),
+              _FixedCrocVersion('croc version 11.6.9'),
             ),
           ],
           child: const MaterialApp(
@@ -168,7 +168,7 @@ void main() {
       await tester.tap(find.text('About'));
       await tester.pumpAndSettle();
 
-      expect(find.text('croc v11.6.7'), findsOneWidget);
+      expect(find.text('croc v11.6.9'), findsOneWidget);
       expect(find.text('GPL-3.0-or-later'), findsOneWidget);
       expect(find.textContaining('GPL-3.0-or-later · croc'), findsNothing);
       expect(find.text('1.5.17+18'), findsOneWidget);

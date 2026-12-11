@@ -4,10 +4,10 @@ library;
 const String appId = 'org.gator.Gator';
 const String appName = 'Gator';
 // appVersion removed: prefer runtime value from appVersionProvider (package_info_plus).
-const String crocVersion = '11.6.7';
+const String crocVersion = '11.6.9';
 const String crocBinary = 'croc';
 
-/// `croc --version` prints `croc version 11.6.7` (optional leading v).
+/// `croc --version` prints `croc version 11.6.9` (optional leading v).
 final RegExp _reportedCrocVersionRe = RegExp(
   r'\bversion\s+v?(\d+\.\d+\.\d+)\b',
   caseSensitive: false,
@@ -19,7 +19,7 @@ String? reportedCrocVersion(String? output) {
   return _reportedCrocVersionRe.firstMatch(output)?.group(1);
 }
 
-/// About label, e.g. `croc v11.6.7`. Uses [reported] when it parses, else the pin.
+/// About label, e.g. `croc v11.6.9`. Uses [reported] when it parses, else the pin.
 String crocAboutLabel([String? reported]) {
   final version = reportedCrocVersion(reported) ?? crocVersion;
   return 'croc v$version';

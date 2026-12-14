@@ -6,13 +6,13 @@ import 'package:gator/models/gator_settings.dart';
 import 'package:gator/services/croc_parser.dart';
 
 void main() {
-  test('pins bundled croc 11.6.9', () {
-    expect(crocVersion, '11.6.9');
-    expect(crocAboutLabel(), 'croc v11.6.9');
-    expect(crocAboutLabel(''), 'croc v11.6.9');
-    expect(crocAboutLabel('croc version 11.6.9'), 'croc v11.6.9');
-    expect(crocAboutLabel('croc version v11.6.9\n'), 'croc v11.6.9');
-    expect(crocAboutLabel('dev'), 'croc v11.6.9');
+  test('pins bundled croc 11.7.2', () {
+    expect(crocVersion, '11.7.2');
+    expect(crocAboutLabel(), 'croc v11.7.2');
+    expect(crocAboutLabel(''), 'croc v11.7.2');
+    expect(crocAboutLabel('croc version 11.7.2'), 'croc v11.7.2');
+    expect(crocAboutLabel('croc version v11.7.2\n'), 'croc v11.7.2');
+    expect(crocAboutLabel('dev'), 'croc v11.7.2');
     expect(crocAboutLabel('croc version 9.0.0'), 'croc v9.0.0');
   });
 

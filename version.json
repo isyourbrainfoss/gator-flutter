@@ -1,8 +1,8 @@
 {
-  "version": "1.5.18",
-  "versionName": "1.5.18",
+  "version": "1.5.19",
+  "versionName": "1.5.19",
   "versionCode": 18,
-  "sha256sum": "15baf816a375e38890bde141f2aca8173644fbbc28d5cbd97d79338c3fd4da03",
+  "sha256sum": "bdcc8b4e65dbb9a533a61ff7fbc2ef89091d7b292edfdf2e5361b5effe8008f1",
   "url": "https://raw.githubusercontent.com/isyourbrainfoss/gator-flutter/gh-pages/gator-arm64-v8a.apk",
-  "uploadTimestamp": 1796986107000
+  "uploadTimestamp": 1798449123000
 }
